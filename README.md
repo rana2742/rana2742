@@ -189,21 +189,7 @@ Building web applications and interactive interfaces using modern development to
 
 ---
 
-## `05` — ACHIEVEMENTS
-
-<div align="center">
-
-### 🏆 PinTech Expo 2026
-
-**1st Position — BZU | 1st Runner-up — PinTech**
-
-Interdisciplinary Project Category
-
-**PKR 100,000 Prize | 1,400+ Projects**
-
-</div>
-
----
+ 
 
 ## `06` — CURRENTLY EXPLORING
 
