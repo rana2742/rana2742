@@ -3,68 +3,95 @@
 
 # Aqib Hussain
 
-### DevOps Engineer | AWS Cloud | Linux | Docker
+### Computer Engineer '27 | DevOps Engineer | Cloud & Software Developer
 
-Building, deploying and maintaining reliable applications and cloud infrastructure.
+**Cloud Infrastructure • Automation • Application Development • AI Projects**
 
-<a href="https://www.linkedin.com/in/aqib-hussain-29474b292/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-<a href="https://github.com/rana2742"><img src="https://img.shields.io/badge/GitHub-rana2742-181717?style=for-the-badge&logo=github&logoColor=white"></a>
+<a href="https://www.linkedin.com/in/aqib-hussain-29474b292/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"></a>
+<a href="https://github.com/rana2742"><img src="https://img.shields.io/badge/GitHub-rana2742-181717?style=for-the-badge&logo=github"></a>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+cloud-based+applications;Automating+infrastructure+and+workflows;Exploring+AI%2FML+and+computer+vision" />
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## 👋 About Me
 
-I'm a Computer Engineering student at **Bahauddin Zakariya University (BZU)** and a DevOps Engineer interested in cloud infrastructure, automation, and reliable deployments.
+I'm a Computer Engineering student at **Bahauddin Zakariya University (BZU)** with practical experience in DevOps, cloud deployment, software development, and technical training.
 
 - 💼 **DevOps Engineer** — SolutionNex
 - 🎓 **Technical Instructor** — Bitops Technologies
 - ☁️ **Technical Team Leader** — AWS Student Builder Group (AWS SBG), BZU
-- 🎯 Interested in DevOps, AWS Cloud Engineering, Linux administration, and CI/CD.
+- 🧩 Interested in solving deployment challenges and building practical technology solutions.
 - 🌍 Open to collaboration and remote opportunities.
 
-## 🛠️ Technologies & Tools
+## 🧰 Skills & Technologies
 
 <div align="center">
 
-**Cloud & Infrastructure**
+### Cloud Platforms
 
-<img src="https://skillicons.dev/icons?i=aws,linux,nginx" />
+<img src="https://skillicons.dev/icons?i=aws,azure" />
 
-**DevOps & Automation**
+### DevOps, Containers & Infrastructure
 
-<img src="https://skillicons.dev/icons?i=docker,bash,git,github,githubactions" />
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,jenkins,githubactions,linux,bash,nginx,terraform,ansible" />
 
-**Programming & Databases**
+### Programming & Web Development
 
-<img src="https://skillicons.dev/icons?i=python,php,mysql" />
+<img src="https://skillicons.dev/icons?i=python,php,js,ts,html,css,react,nextjs,nodejs,express,tailwind" />
+
+### Databases & Tools
+
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,git,github,vscode" />
+
+### AI & Machine Learning
+
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv" />
 
 </div>
 
-## 🚀 Featured Project
+## 🚀 Projects & Practical Work
 
-### AWS Student Builder Group — BZU
+### 1. AWS Student Builder Group — BZU
 
-A community platform for AWS Student Builders at Bahauddin Zakariya University.
+Community platform for AWS Student Builders at Bahauddin Zakariya University.
 
-**Technical focus:**
-- Application deployment and hosting
+- Website deployment and hosting
 - Linux server administration
-- Nginx configuration and reverse proxy
-- Troubleshooting live applications and infrastructure
+- Nginx reverse proxy configuration
+- Application and infrastructure troubleshooting
 
-🔗 [Explore Repository](https://github.com/rana2742/sbgbzu)
+[**View Repository →**](https://github.com/rana2742/sbgbzu)
 
-## 🎯 Current Focus
+### 2. Dockerized Application Infrastructure
 
-| Area | Focus |
+Practical deployment of multiple applications hosted on AWS EC2.
+
+- Docker and Docker Compose
+- Centralized Nginx reverse proxy
+- Container networking
+- Server maintenance and troubleshooting
+
+### 3. X-ray Fracture Detection AI
+
+An ongoing computer vision project focused on fracture identification and localization in X-ray images.
+
+- Python, TensorFlow and PyTorch
+- YOLO-based object detection
+- Image classification and model evaluation
+- Explainability and localization research
+
+## 🎯 Areas of Interest
+
+| Domain | Technologies |
 |---|---|
-| Cloud | AWS infrastructure and services |
-| Systems | Linux administration |
-| Containers | Docker and multi-container deployments |
-| Networking | Nginx and reverse proxy |
-| Automation | Bash, Git and deployment workflows |
+| Cloud Engineering | AWS, Azure |
+| DevOps | CI/CD, Docker, Kubernetes, Jenkins |
+| Systems & Networking | Linux, Nginx, Bash |
+| Software Development | React, Next.js, Node.js, PHP |
+| AI & Computer Vision | Python, YOLO, TensorFlow, PyTorch |
 
 ## 🤝 Let's Connect
 
@@ -75,6 +102,6 @@ A community platform for AWS Student Builders at Bahauddin Zakariya University.
 
 <br><br>
 
-**BUILD • AUTOMATE • LEARN • IMPROVE**
+**BUILD · AUTOMATE · DEVELOP · LEARN**
 
 </div>
