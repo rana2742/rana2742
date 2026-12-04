@@ -1,66 +1,80 @@
 
-# Hi, I'm Aqib Hussain 👋
+<div align="center">
+
+# Aqib Hussain
 
 ### DevOps Engineer | AWS Cloud | Linux | Docker
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://www.linkedin.com/in/aqib-hussain-29474b292/)
-[![GitHub](https://img.shields.io/badge/GitHub-rana2742-black?logo=github)](https://github.com/rana2742)
+Building, deploying and maintaining reliable applications and cloud infrastructure.
+
+<a href="https://www.linkedin.com/in/aqib-hussain-29474b292/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+<a href="https://github.com/rana2742"><img src="https://img.shields.io/badge/GitHub-rana2742-181717?style=for-the-badge&logo=github&logoColor=white"></a>
+
+</div>
 
 ---
 
 ## 👨‍💻 About Me
 
-I'm a Computer Engineering student and DevOps Engineer passionate about cloud infrastructure, automation, and reliable deployments.
+I'm a Computer Engineering student at **Bahauddin Zakariya University (BZU)** and a DevOps Engineer interested in cloud infrastructure, automation, and reliable deployments.
 
-- 💼 DevOps Engineer at SolutionNex
-- 🎓 Technical Instructor at Bitops Technologies
-- ☁️ Technical Team Leader at AWS Student Builder Group (AWS SBG) BZU
-- 🌱 Learning and building with AWS, Linux, Docker and CI/CD.
-- 🤝 Interested in international remote opportunities and collaboration.
+- 💼 **DevOps Engineer** — SolutionNex
+- 🎓 **Technical Instructor** — Bitops Technologies
+- ☁️ **Technical Team Leader** — AWS Student Builder Group (AWS SBG), BZU
+- 🎯 Interested in DevOps, AWS Cloud Engineering, Linux administration, and CI/CD.
+- 🌍 Open to collaboration and remote opportunities.
 
 ## 🛠️ Technologies & Tools
 
-### Cloud & Infrastructure
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx)
+<div align="center">
 
-### DevOps & Automation
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash)
+**Cloud & Infrastructure**
 
-### Development
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql)
+<img src="https://skillicons.dev/icons?i=aws,linux,nginx" />
+
+**DevOps & Automation**
+
+<img src="https://skillicons.dev/icons?i=docker,bash,git,github,githubactions" />
+
+**Programming & Databases**
+
+<img src="https://skillicons.dev/icons?i=python,php,mysql" />
+
+</div>
 
 ## 🚀 Featured Project
 
 ### AWS Student Builder Group — BZU
 
-A web platform supporting community information, events and builder profiles.
+A community platform for AWS Student Builders at Bahauddin Zakariya University.
 
-**Focus:** Application deployment, server administration, hosting and infrastructure troubleshooting.
+**Technical focus:**
+- Application deployment and hosting
+- Linux server administration
+- Nginx configuration and reverse proxy
+- Troubleshooting live applications and infrastructure
 
-[Explore Project](https://github.com/rana2742/sbgbzu)
+🔗 [Explore Repository](https://github.com/rana2742/sbgbzu)
 
-## 📊 GitHub Statistics
+## 🎯 Current Focus
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=rana2742&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rana2742&layout=compact&theme=tokyonight&hide_border=true)
+| Area | Focus |
+|---|---|
+| Cloud | AWS infrastructure and services |
+| Systems | Linux administration |
+| Containers | Docker and multi-container deployments |
+| Networking | Nginx and reverse proxy |
+| Automation | Bash, Git and deployment workflows |
 
 ## 🤝 Let's Connect
 
-- LinkedIn: https://www.linkedin.com/in/aqib-hussain-29474b292/
-- GitHub: https://github.com/rana2742
-
----
-
 <div align="center">
 
-**Build | Automate | Learn | Improve**
+<a href="https://www.linkedin.com/in/aqib-hussain-29474b292/"><img src="https://img.shields.io/badge/LinkedIn-Aqib%20Hussain-0A66C2?style=for-the-badge&logo=linkedin"></a>
+<a href="https://github.com/rana2742"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github"></a>
+
+<br><br>
+
+**BUILD • AUTOMATE • LEARN • IMPROVE**
 
 </div>
